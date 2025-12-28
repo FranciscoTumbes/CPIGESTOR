@@ -1,0 +1,25 @@
+/* === Botón flotante estilo WhatsApp === */
+.wcp-whatsapp-icon {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366; /* verde WhatsApp */
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    cursor: pointer;
+    z-index: 9999;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.wcp-whatsapp-icon:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+}
+.wcp-whatsapp-icon img {
+    width: 32px;
+    height: 32px;
+}

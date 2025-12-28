@@ -1,0 +1,24 @@
+[15-Jul-2025 02:56:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function plugin_basename() in /home/cpigesto/public_html/wp-content/plugins/ultimate-addons-for-gutenberg/ultimate-addons-for-gutenberg.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/cpigesto/public_html/wp-content/plugins/ultimate-addons-for-gutenberg/ultimate-addons-for-gutenberg.php on line 16
+[15-Jul-2025 02:56:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function plugin_basename() in /home/cpigesto/public_html/wp-content/plugins/ultimate-addons-for-gutenberg/ultimate-addons-for-gutenberg.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/cpigesto/public_html/wp-content/plugins/ultimate-addons-for-gutenberg/ultimate-addons-for-gutenberg.php on line 16
+[15-Jul-2025 02:56:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function plugin_basename() in /home/cpigesto/public_html/wp-content/plugins/ultimate-addons-for-gutenberg/ultimate-addons-for-gutenberg.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/cpigesto/public_html/wp-content/plugins/ultimate-addons-for-gutenberg/ultimate-addons-for-gutenberg.php on line 16
+[15-Jul-2025 02:56:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function plugin_basename() in /home/cpigesto/public_html/wp-content/plugins/ultimate-addons-for-gutenberg/ultimate-addons-for-gutenberg.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/cpigesto/public_html/wp-content/plugins/ultimate-addons-for-gutenberg/ultimate-addons-for-gutenberg.php on line 16
+[15-Jul-2025 02:56:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function plugin_basename() in /home/cpigesto/public_html/wp-content/plugins/ultimate-addons-for-gutenberg/ultimate-addons-for-gutenberg.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/cpigesto/public_html/wp-content/plugins/ultimate-addons-for-gutenberg/ultimate-addons-for-gutenberg.php on line 16
+[15-Jul-2025 02:56:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function plugin_basename() in /home/cpigesto/public_html/wp-content/plugins/ultimate-addons-for-gutenberg/ultimate-addons-for-gutenberg.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/cpigesto/public_html/wp-content/plugins/ultimate-addons-for-gutenberg/ultimate-addons-for-gutenberg.php on line 16

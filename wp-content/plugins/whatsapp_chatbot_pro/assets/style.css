@@ -1,0 +1,41 @@
+#wcp-root { z-index:100000; font-family: Arial, sans-serif; }
+#wcp-root.pos-right { position: fixed; right: 20px; bottom: 20px; }
+#wcp-root.pos-left { position: fixed; left: 20px; bottom: 20px; }
+/*#wcp-icon { width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; color:#fff; cursor:pointer; box-shadow:0 6px 18px rgba(0,0,0,0.2); }*/
+
+#wcp-box { width:360px; max-width:calc(100vw - 40px); background:#fff; border-radius:10px; box-shadow:0 12px 36px rgba(0,0,0,0.2); overflow:hidden; }
+.wcp-header { padding:10px; color:#fff; font-weight:600; }
+.wcp-body { padding:10px; max-height:360px; overflow:auto; background:#f7f7f7; }
+.wcp-footer { padding:10px; border-top:1px solid #eee; text-align:center; }
+.wcp-q { font-weight:600; margin-bottom:8px; }
+.wcp-input { width:100%; padding:8px; margin-bottom:8px; border-radius:6px; border:1px solid #ddd; }
+.wcp-send { background:#eee; border: none; padding:8px 10px; border-radius:6px; cursor:pointer; }
+.wcp-choice { background:#fff; padding:8px; margin:6px 0; border-radius:8px; cursor:pointer; border:1px solid #eee; }
+.wcp-user { text-align:right; background:#dcf8c6; padding:8px; margin:6px 0; border-radius:8px; }
+.wcp-bot { text-align:left; background:#fff; padding:8px; margin:6px 0; border-radius:8px; border:1px solid #eee; }
+/* === Botón flotante estilo WhatsApp === */
+#wcp-icon {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366; /* verde WhatsApp */
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    cursor: pointer;
+    z-index: 9999;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#wcp-icon:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+}
+#wcp-icon img {
+    width: 32px;
+    height: 32px;
+}
+#wcp-icon:before { content:"💬"; font-size:28px; }

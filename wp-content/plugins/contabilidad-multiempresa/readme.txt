@@ -1,0 +1,1 @@
+Contabilidad Multiempresa - Versión inicial. Instale en /wp-content/plugins/ y active el plugin desde el panel de administración.
